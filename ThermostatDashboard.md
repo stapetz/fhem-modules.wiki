@@ -20,6 +20,10 @@ werden ebenfalls erkannt.
   ausblenden; der Raum über dem Thermostatnamen analog mit
   `attr <Name> showRoom 0`
 
+## Dashboard
+
+![ThermostatDashboard](https://raw.githubusercontent.com/wiki/stapetz/fhem-modules/images/thermostatdashboard-dashboard.png)
+
 ## Installation
 
 ```fhem

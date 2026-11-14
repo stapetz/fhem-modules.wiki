@@ -7,6 +7,10 @@ zusätzlich historische Temperaturwerte als Verlauf angezeigt. Optionale
 Feuchte-Readings werden als zweite Datenreihe und in der Messwerttabelle
 berücksichtigt.
 
+## Dashboard
+
+![TemperatureCollector-Dashboard](https://raw.githubusercontent.com/wiki/stapetz/fhem-modules/images/temperaturecollector-dashboard.png)
+
 ## Installation
 
 ```fhem

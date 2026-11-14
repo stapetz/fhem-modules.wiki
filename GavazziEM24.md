@@ -18,6 +18,10 @@ verwendet werden.
 - Langsam pulsierender grüner Verbindungs-/Statuspunkt bei einem aktiven
   beziehungsweise ordnungsgemäßen Zustand
 
+## Dashboard
+
+![GavazziEM24-Dashboard](https://raw.githubusercontent.com/wiki/stapetz/fhem-modules/images/gavazzi-dashboard.png)
+
 ## Installation
 
 ```fhem
