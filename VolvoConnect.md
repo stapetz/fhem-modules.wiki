@@ -42,6 +42,22 @@ führt Schritt für Schritt durch Einrichtung, laufenden Betrieb, Dashboard,
 Fahrzeugbefehle, Backups und Fehlerbehebung. Für eine neue Installation sollte
 sie vollständig gelesen werden.
 
+## Volvo-ID-Migration (Keycloak)
+
+Volvo stellt die Volvo-ID-Anmeldung bis zum 31. Januar 2027 auf eine
+Keycloak-basierte IAM um. Neue Anwendungen im Developer Portal erhalten
+Client-IDs mit dem Präfix `vid-dc-`. Das Modul unterstützt beide Dienste; für
+den neuen Dienst wird am Device das Attribut `keycloakService 1` gesetzt.
+
+**Hinweis für Modulversionen bis 1.1.2:** Beim Keycloak-Dienst wurde der
+Berechtigungsumfang `energy:state:read` nicht angefordert. Die Energy API
+antwortete mit `AUTHORIZATION_ERROR`, und die `state_*`-Readings (z. B.
+`state_batteryChargeLevel`) fehlten. Seit **Version 1.1.3** ist das behoben
+und Fehlerantworten der Energy API erscheinen im Reading `lastError`. Nach
+dem Update auf 1.1.3 einmal `set <name> reauth` ausführen und die Anmeldung
+wiederholen; danach gegebenenfalls die Pseudo-Readings `state_code` und
+`state_message` mit `deletereading` entfernen.
+
 ## Darstellung im fhem-cms
 
 Wer seine FHEM-Oberfläche mit [fhem-cms](https://github.com/stapetz/fhem-cms)
