@@ -82,6 +82,5 @@ Rohansicht einige Vorzüge:
 
 - [Installations- und Betriebsdokumentation](https://github.com/stapetz/fhem-modules/blob/main/docs/volvo/DOKUMENTATION.md)
 - [README des Moduls](https://github.com/stapetz/fhem-modules/blob/main/docs/volvo/README.md)
-- [FHEM-Wiki-Kopiervorlage (MediaWiki)](https://github.com/stapetz/fhem-modules/blob/main/docs/volvo/volvoconnect-fhem-wiki.mediawiki)
 - [Änderungsprotokoll `CHANGED_volvo`](https://github.com/stapetz/fhem-modules/blob/main/CHANGED_volvo)
 - Moduldatei: [`FHEM/50_VolvoConnect.pm`](https://github.com/stapetz/fhem-modules/blob/main/FHEM/50_VolvoConnect.pm)
